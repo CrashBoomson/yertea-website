@@ -68,16 +68,33 @@
         "@type": "Organization",
         "@id": "https://yertea.co/#organization",
         "name": "Yertea Co.",
+        "legalName": "Natural Drink Company LLC",
         "url": "https://yertea.co/",
+        "email": "jeremy.slanker@yertea.co",
+        "telephone": "+1-440-269-0511",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2071 West 101st Street",
+          "addressLocality": "Cleveland",
+          "addressRegion": "OH",
+          "postalCode": "44102",
+          "addressCountry": "US"
+        },
         "logo": "https://yertea.co/Images/yertea-logo-main.png",
         "sameAs": [
-          "https://www.facebook.com/profile.php?id=61586035671836"
+          "https://www.facebook.com/profile.php?id=61586035671836",
+          "https://www.instagram.com/yertea.co/"
         ],
-        "description": "Craft botanical beverage company brewing natural yerba mate energy tonics in 12oz long-neck glass bottles.",
-        "areaServed": {
-          "@type": "Country",
-          "name": "United States"
-        }
+        "description": "Craft botanical beverage company in Cleveland, Ohio brewing natural yerba mate energy tonics in 12oz long-neck glass bottles.",
+        "areaServed": [
+          { "@type": "City", "name": "Cleveland, OH" },
+          { "@type": "State", "name": "Ohio" },
+          { "@type": "State", "name": "Pennsylvania" },
+          { "@type": "State", "name": "Michigan" },
+          { "@type": "State", "name": "Indiana" },
+          { "@type": "State", "name": "Kentucky" },
+          { "@type": "State", "name": "New York" }
+        ]
       },
       {
         "@type": "WebSite",
@@ -881,8 +898,19 @@
           <article class="group relative rounded-3xl bg-[#2e4651] border border-white/15 p-8 flex flex-col justify-between hover:border-yertea-pink/80 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_16px_40px_rgba(236,20,140,0.25)]">
             <div>
               <div class="flex items-center justify-between mb-6">
-                <div class="w-12 h-12 rounded-2xl bg-yertea-pink/15 border border-yertea-pink/40 flex items-center justify-center text-2xl">
-                  🫐
+                <div class="w-12 h-12 rounded-2xl bg-yertea-pink/15 border border-yertea-pink/40 flex items-center justify-center">
+                  <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none" aria-label="Raspberry">
+                    <path d="M16 4c-1.5 2-2.5 3.5-2.5 5.5 0 .8.4 1.5 1 2h3c.6-.5 1-1.2 1-2C18.5 7.5 17.5 6 16 4z" fill="#48b843"/>
+                    <path d="M12.5 6.5c1.5 0 2.8 1.2 3.5 2.5-1.5.5-3.2.2-4.2-.8-.5-.5-.2-1.7.7-1.7zm7 0c-1.5 0-2.8 1.2-3.5 2.5 1.5.5 3.2.2 4.2-.8.5-.5.2-1.7-.7-1.7z" fill="#48b843"/>
+                    <circle cx="13" cy="13" r="3" fill="#ec148c"/>
+                    <circle cx="19" cy="13" r="3" fill="#ec148c"/>
+                    <circle cx="10.5" cy="17.5" r="3" fill="#ec148c"/>
+                    <circle cx="16" cy="17" r="3.2" fill="#ff3da8"/>
+                    <circle cx="21.5" cy="17.5" r="3" fill="#ec148c"/>
+                    <circle cx="12.5" cy="22" r="2.8" fill="#ec148c"/>
+                    <circle cx="19.5" cy="22" r="2.8" fill="#ec148c"/>
+                    <circle cx="16" cy="25" r="2.8" fill="#d8107e"/>
+                  </svg>
                 </div>
                 <div class="text-right">
                   <span class="pack-badge block text-[11px] font-display font-black uppercase tracking-wider px-3 py-1 rounded-full bg-white/10 text-white/80">
@@ -1243,6 +1271,45 @@
 
       </div>
     </section>
+
+    <!-- ========================================================
+         DROP LIST / EMAIL SIGNUP (NO DISCOUNT)
+         ======================================================== -->
+    <section id="drop-list" class="py-14 bg-[#233640] border-t border-white/10">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <span class="inline-block text-xs font-display font-black uppercase tracking-widest text-yertea-teal mb-2">Fresh Batches &amp; Local Drops</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-black uppercase text-white mb-3">
+          Join the Yertea Drop List
+        </h2>
+        <p class="text-white/75 text-sm max-w-lg mx-auto mb-6">
+          Get notified when new small-batch brews drop, where to find us at Cleveland farmers markets, and new local stockists.
+        </p>
+        <form id="droplist-form" action="https://api.web3forms.com/submit" method="POST" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+          <input type="hidden" name="access_key" value="347cd031-59a0-49cb-905c-bdb24645f4e8" />
+          <input type="hidden" name="subject" value="⚡ New Yertea Drop List Subscriber" />
+          <input type="hidden" name="from_name" value="Yertea Drop List" />
+          <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
+          <input
+            id="droplist-email"
+            type="email"
+            name="email"
+            required
+            placeholder="you@example.com"
+            aria-label="Email address for Yertea Drop List"
+            class="flex-1 bg-[#2e4651] border border-white/20 rounded-xl px-4 py-3 text-white placeholder-white/45 focus:outline-none focus:border-yertea-teal text-sm"
+          />
+          <button
+            id="droplist-submit-btn"
+            type="submit"
+            class="bg-yertea-teal hover:bg-[#00ccc3] text-[#132026] font-display uppercase tracking-wider font-black px-6 py-3 rounded-xl transition transform active:scale-95 text-sm cursor-pointer whitespace-nowrap"
+          >
+            Notify Me ⚡
+          </button>
+        </form>
+        <p id="droplist-success" class="hidden text-xs font-bold text-yertea-green mt-3">You're on the list! We'll keep you posted on fresh batches and local drops.</p>
+        <p id="droplist-error" class="hidden text-xs font-bold text-yertea-pink mt-3"></p>
+      </div>
+    </section>
   </main>
 
   <!-- ========================================================
@@ -1251,24 +1318,45 @@
   <footer class="py-12 bg-[#2e4651] border-t border-white/15 text-center text-xs text-white/70 font-bold">
     <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-8">
       
-      <!-- Brand Copyright -->
-      <div class="flex items-center gap-3">
+      <!-- Brand Copyright & Contact -->
+      <div class="flex flex-col sm:flex-row items-center gap-3 text-center sm:text-left">
         <img src="Images/yertea-logo-main.png" alt="Yertea" width="40" height="40" class="h-10 w-auto opacity-95" />
-        <span class="font-display tracking-wider text-white/80">© YERTEA CO. ALL RIGHTS RESERVED.</span>
+        <div>
+          <span class="block font-display tracking-wider text-white/85">© 2026 YERTEA CO. / NATURAL DRINK COMPANY LLC.</span>
+          <span class="block text-[11px] text-white/60 mt-0.5">
+            Cleveland, OH &middot; <a href="mailto:jeremy.slanker@yertea.co" class="hover:text-yertea-teal transition">jeremy.slanker@yertea.co</a> &middot; (440) 269-0511
+          </span>
+        </div>
       </div>
 
-      <!-- Navigation Links -->
-      <div class="flex flex-wrap items-center justify-center gap-6 sm:gap-8 text-white/80">
+      <!-- Navigation & Policy Links -->
+      <div class="flex flex-wrap items-center justify-center gap-5 sm:gap-6 text-white/80">
         <a href="#flavors" class="hover:text-yertea-green transition">Buy Here</a>
         <a href="#formula" class="hover:text-yertea-teal transition">The Brew</a>
         <a href="#vibe" class="hover:text-yertea-pink transition">The Vibe</a>
         <a href="#faq" class="hover:text-yertea-teal transition">FAQ</a>
         <a href="#wholesale" class="hover:text-yertea-green transition">Wholesale</a>
+        <span class="text-white/25 hidden sm:inline">|</span>
+        <a href="/privacy.html" class="hover:text-yertea-teal transition">Privacy</a>
+        <a href="/terms.html" class="hover:text-yertea-teal transition">Terms</a>
+        <a href="/refund-policy.html" class="hover:text-yertea-teal transition">Refunds</a>
       </div>
 
       <!-- Find Us On Social Section -->
       <div class="flex items-center gap-3.5">
         <span class="font-display uppercase tracking-widest text-[11px] text-white/75">Find Us On</span>
+        <a 
+          href="https://www.instagram.com/yertea.co/" 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          aria-label="Find Yertea on Instagram"
+          title="Yertea on Instagram"
+          class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/10 hover:bg-gradient-to-tr hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] border border-white/20 hover:border-white/40 text-white transition transform hover:scale-110 shadow-md"
+        >
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm4.25 3.25a5.25 5.25 0 1 1 0 10.5 5.25 5.25 0 0 1 0-10.5zm0 1.5a3.75 3.75 0 1 0 0 7.5 3.75 3.75 0 0 0 0-7.5zm5.5-2.125a1.125 1.125 0 1 1 0 2.25 1.125 1.125 0 0 1 0-2.25z"/>
+          </svg>
+        </a>
         <a 
           href="https://www.facebook.com/profile.php?id=61586035671836" 
           target="_blank" 
@@ -1315,7 +1403,7 @@
         name: 'Raspberry Single',
         subtitle: '1 × 12oz Glass Bottle',
         unitPrice: 3.89,
-        emoji: '🫐',
+        emoji: '🍓',
         accent: '#ec148c'
       },
       'classic-sixpack': {
@@ -1342,7 +1430,7 @@
         name: 'Raspberry Six-Pack',
         subtitle: '6 × 12oz Glass Bottles',
         unitPrice: 22.50,
-        emoji: '🫐',
+        emoji: '🍓',
         accent: '#ec148c'
       }
     };
@@ -1761,6 +1849,42 @@
     function resetWholesaleForm() {
       wholesaleSuccess.classList.add('hidden');
       wholesaleForm.classList.remove('hidden');
+    }
+
+    // Drop List Email Signup Handler
+    const droplistForm = document.getElementById('droplist-form');
+    const droplistSuccess = document.getElementById('droplist-success');
+    const droplistError = document.getElementById('droplist-error');
+    const droplistBtn = document.getElementById('droplist-submit-btn');
+
+    if (droplistForm) {
+      droplistForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        droplistError.classList.add('hidden');
+        droplistSuccess.classList.add('hidden');
+        const originalText = droplistBtn.textContent;
+        droplistBtn.disabled = true;
+        droplistBtn.textContent = 'Joining...';
+        try {
+          const response = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            body: new FormData(droplistForm)
+          });
+          const result = await response.json();
+          if (response.ok && result.success) {
+            droplistForm.reset();
+            droplistSuccess.classList.remove('hidden');
+          } else {
+            throw new Error(result.message || 'Signup failed. Please try again.');
+          }
+        } catch (err) {
+          droplistError.textContent = err.message || 'Network error—please try again.';
+          droplistError.classList.remove('hidden');
+        } finally {
+          droplistBtn.disabled = false;
+          droplistBtn.textContent = originalText;
+        }
+      });
     }
   </script>
 
