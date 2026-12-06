@@ -37,6 +37,16 @@ export async function onRequestPost(context) {
     params.append("shipping_address_collection[allowed_countries][0]", "US");
     params.append("allow_promotion_codes", "true");
 
+    // Prevent $0 out-of-state parcel losses: offer $0 Northeast Ohio Local Pickup + $9.95 Regional Ground Shipping
+    params.append("shipping_options[0][shipping_rate_data][type]", "fixed_amount");
+    params.append("shipping_options[0][shipping_rate_data][fixed_amount][amount]", "0");
+    params.append("shipping_options[0][shipping_rate_data][fixed_amount][currency]", "usd");
+    params.append("shipping_options[0][shipping_rate_data][display_name]", "Northeast Ohio Local Pickup / Delivery (Cleveland Area)");
+    params.append("shipping_options[1][shipping_rate_data][type]", "fixed_amount");
+    params.append("shipping_options[1][shipping_rate_data][fixed_amount][amount]", "995");
+    params.append("shipping_options[1][shipping_rate_data][fixed_amount][currency]", "usd");
+    params.append("shipping_options[1][shipping_rate_data][display_name]", "Regional Ground Parcel Shipping (US)");
+
     items.forEach((item, index) => {
       if (!item.price || !item.price.startsWith("price_")) {
         throw new Error(`Invalid Stripe Price ID for ${item.name || "item"}.`);
