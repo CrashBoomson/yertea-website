@@ -1283,27 +1283,51 @@
         <p class="text-white/75 text-sm max-w-lg mx-auto mb-6">
           Get notified when new small-batch brews drop, where to find us at Cleveland farmers markets, and new local stockists.
         </p>
-        <form id="droplist-form" action="https://api.web3forms.com/submit" method="POST" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+        <form id="droplist-form" action="https://api.web3forms.com/submit" method="POST" class="max-w-lg mx-auto space-y-3 text-left">
           <input type="hidden" name="access_key" value="347cd031-59a0-49cb-905c-bdb24645f4e8" />
           <input type="hidden" name="subject" value="⚡ New Yertea Drop List Subscriber" />
           <input type="hidden" name="from_name" value="Yertea Drop List" />
           <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
-          <input
-            id="droplist-email"
-            type="email"
-            name="email"
-            required
-            placeholder="you@example.com"
-            aria-label="Email address for Yertea Drop List"
-            class="flex-1 bg-[#2e4651] border border-white/20 rounded-xl px-4 py-3 text-white placeholder-white/45 focus:outline-none focus:border-yertea-teal text-sm"
-          />
-          <button
-            id="droplist-submit-btn"
-            type="submit"
-            class="bg-yertea-teal hover:bg-[#00ccc3] text-[#132026] font-display uppercase tracking-wider font-black px-6 py-3 rounded-xl transition transform active:scale-95 text-sm cursor-pointer whitespace-nowrap"
-          >
-            Notify Me ⚡
-          </button>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <input
+              id="droplist-email"
+              type="email"
+              name="email"
+              required
+              placeholder="you@example.com"
+              aria-label="Email address for Yertea Drop List"
+              class="flex-1 bg-[#2e4651] border border-white/20 rounded-xl px-4 py-3 text-white placeholder-white/45 focus:outline-none focus:border-yertea-teal text-sm"
+            />
+            <input
+              id="droplist-phone"
+              type="tel"
+              name="phone"
+              placeholder="Mobile # for SMS Drops (Optional)"
+              aria-label="Mobile phone number for Yertea SMS Drops (optional)"
+              class="flex-1 bg-[#2e4651] border border-white/20 rounded-xl px-4 py-3 text-white placeholder-white/45 focus:outline-none focus:border-yertea-teal text-sm"
+            />
+          </div>
+          <label class="flex items-start gap-2.5 text-[11px] leading-snug text-white/70 cursor-pointer px-1">
+            <input
+              id="droplist-sms-consent"
+              type="checkbox"
+              name="sms_consent"
+              value="Yes"
+              class="mt-0.5 accent-yertea-teal shrink-0"
+            />
+            <span>
+              I agree to receive recurring automated promotional and local market/batch drop text messages from <strong>Natural Drink Company LLC (Yertea Co.)</strong> at the mobile number provided. Consent is not a condition of purchase. Message frequency varies. Msg &amp; data rates may apply. Reply <strong>STOP</strong> to cancel, <strong>HELP</strong> for help. View our <a href="/privacy.html" class="text-yertea-teal hover:underline">Privacy Policy</a> and <a href="/terms.html" class="text-yertea-teal hover:underline">Terms of Service</a>.
+            </span>
+          </label>
+          <div class="text-center pt-1">
+            <button
+              id="droplist-submit-btn"
+              type="submit"
+              class="w-full sm:w-auto bg-yertea-teal hover:bg-[#00ccc3] text-[#132026] font-display uppercase tracking-wider font-black px-8 py-3 rounded-xl transition transform active:scale-95 text-sm cursor-pointer whitespace-nowrap"
+            >
+              Notify Me ⚡
+            </button>
+          </div>
         </form>
         <p id="droplist-success" class="hidden text-xs font-bold text-yertea-green mt-3">You're on the list! We'll keep you posted on fresh batches and local drops.</p>
         <p id="droplist-error" class="hidden text-xs font-bold text-yertea-pink mt-3"></p>
@@ -1861,6 +1885,13 @@
         e.preventDefault();
         droplistError.classList.add('hidden');
         droplistSuccess.classList.add('hidden');
+        const phoneInput = document.getElementById('droplist-phone');
+        const smsConsent = document.getElementById('droplist-sms-consent');
+        if (phoneInput && phoneInput.value.trim() && smsConsent && !smsConsent.checked) {
+          droplistError.textContent = 'Please check the SMS consent box to receive text drops at your mobile number (or leave mobile blank for email only).';
+          droplistError.classList.remove('hidden');
+          return;
+        }
         const originalText = droplistBtn.textContent;
         droplistBtn.disabled = true;
         droplistBtn.textContent = 'Joining...';
