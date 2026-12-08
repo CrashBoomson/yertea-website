@@ -1287,6 +1287,8 @@
           <input type="hidden" name="access_key" value="347cd031-59a0-49cb-905c-bdb24645f4e8" />
           <input type="hidden" name="subject" value="⚡ New Yertea Drop List Subscriber" />
           <input type="hidden" name="from_name" value="Yertea Drop List" />
+          <input type="hidden" name="opt_in_source" value="https://www.yertea.co/#drop-list" />
+          <input type="hidden" id="droplist-consent-ts" name="consent_timestamp" value="" />
           <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
           <div class="flex flex-col sm:flex-row gap-3">
             <input
@@ -1891,6 +1893,10 @@
           droplistError.textContent = 'Please check the SMS consent box to receive text drops at your mobile number (or leave mobile blank for email only).';
           droplistError.classList.remove('hidden');
           return;
+        }
+        const consentTsInput = document.getElementById('droplist-consent-ts');
+        if (consentTsInput) {
+          consentTsInput.value = (smsConsent && smsConsent.checked) ? new Date().toISOString() : 'N/A (email only)';
         }
         const originalText = droplistBtn.textContent;
         droplistBtn.disabled = true;
