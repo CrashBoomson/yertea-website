@@ -1,12 +1,45 @@
-export async function onRequestPost(context) {
-  const { request, env } = context;
+const ALLOWED_PRICE_IDS = new Set([
+  "price_1UZjecAWnzblCVmWbKDzx9nT", // Classic Single
+  "price_1UZjqMAWnzblCVmWumb9sPuV", // Lemon Honey Single
+  "price_1UZjnvAWnzblCVmWxlOVLd4F", // Raspberry Single
+  "price_1UarekAWnzblCVmWl7vXTmHn", // Classic Six-Pack
+  "price_1UargqAWnzblCVmWap3RAhUx", // Lemon Honey Six-Pack
+  "price_1UarfjAWnzblCVmW5ODHwDgD", // Raspberry Six-Pack
+]);
 
-  const corsHeaders = {
-    "Access-Control-Allow-Origin": "*",
+function isAllowedOrigin(origin) {
+  if (!origin) return true;
+  return (
+    origin === "https://yertea.co" ||
+    origin === "https://www.yertea.co" ||
+    /^https:\/\/([a-z0-9-]+\.)?yertea-website\.pages\.dev$/i.test(origin) ||
+    /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i.test(origin)
+  );
+}
+
+function buildCorsHeaders(request) {
+  const origin = request.headers.get("Origin") || "";
+  const allowedOrigin = origin && isAllowedOrigin(origin) ? origin : "https://yertea.co";
+  return {
+    "Access-Control-Allow-Origin": allowedOrigin,
     "Access-Control-Allow-Methods": "POST, OPTIONS",
     "Access-Control-Allow-Headers": "Content-Type",
-    "Content-Type": "application/json"
+    "Vary": "Origin",
+    "Content-Type": "application/json",
   };
+}
+
+export async function onRequestPost(context) {
+  const { request, env } = context;
+  const corsHeaders = buildCorsHeaders(request);
+  const requestOrigin = request.headers.get("Origin") || "";
+
+  if (!isAllowedOrigin(requestOrigin)) {
+    return new Response(
+      JSON.stringify({ error: "Origin not permitted." }),
+      { status: 403, headers: corsHeaders }
+    );
+  }
 
   try {
     if (!env.STRIPE_SECRET_KEY) {
@@ -19,9 +52,9 @@ export async function onRequestPost(context) {
     const body = await request.json();
     const items = body.items;
 
-    if (!Array.isArray(items) || items.length === 0) {
+    if (!Array.isArray(items) || items.length === 0 || items.length > 20) {
       return new Response(
-        JSON.stringify({ error: "Your cart is empty." }),
+        JSON.stringify({ error: "Your cart is empty or exceeds the item limit." }),
         { status: 400, headers: corsHeaders }
       );
     }
@@ -47,14 +80,18 @@ export async function onRequestPost(context) {
     params.append("shipping_options[1][shipping_rate_data][fixed_amount][currency]", "usd");
     params.append("shipping_options[1][shipping_rate_data][display_name]", "Regional Ground Parcel Shipping (US)");
 
-    items.forEach((item, index) => {
-      if (!item.price || !item.price.startsWith("price_")) {
-        throw new Error(`Invalid Stripe Price ID for ${item.name || "item"}.`);
+    for (let index = 0; index < items.length; index++) {
+      const item = items[index];
+      if (!item || typeof item.price !== "string" || !ALLOWED_PRICE_IDS.has(item.price)) {
+        return new Response(
+          JSON.stringify({ error: "Invalid or unsupported product price ID." }),
+          { status: 400, headers: corsHeaders }
+        );
       }
       const qty = Math.max(1, Math.min(99, parseInt(item.quantity, 10) || 1));
       params.append(`line_items[${index}][price]`, item.price);
       params.append(`line_items[${index}][quantity]`, String(qty));
-    });
+    }
 
     const stripeResponse = await fetch("https://api.stripe.com/v1/checkout/sessions", {
       method: "POST",
@@ -86,13 +123,11 @@ export async function onRequestPost(context) {
   }
 }
 
-export async function onRequestOptions() {
+export async function onRequestOptions(context) {
+  const { request } = context;
+  const corsHeaders = buildCorsHeaders(request);
   return new Response(null, {
     status: 204,
-    headers: {
-      "Access-Control-Allow-Origin": "*",
-      "Access-Control-Allow-Methods": "POST, OPTIONS",
-      "Access-Control-Allow-Headers": "Content-Type"
-    }
+    headers: corsHeaders,
   });
 }

@@ -71,6 +71,22 @@
         "legalName": "Natural Drink Company LLC",
         "url": "https://yertea.co/",
         "email": "info@yertea.co",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "info@yertea.co",
+          "areaServed": "US",
+          "availableLanguage": "English"
+        },
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Cleveland, Ohio"
+        },
+        "knowsAbout": [
+          "Yerba Mate",
+          "Botanical Beverages",
+          "Hot-Fill Craft Bottling"
+        ],
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "2071 West 101st Street",
@@ -103,9 +119,23 @@
         "publisher": { "@id": "https://yertea.co/#organization" }
       },
       {
+        "@type": "MerchantReturnPolicy",
+        "@id": "https://yertea.co/#return-policy",
+        "name": "Yertea Refund & Glass Breakage Policy",
+        "url": "https://yertea.co/refund-policy.html",
+        "applicableCountry": "US",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 7,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn"
+      },
+      {
         "@type": "Product",
         "@id": "https://yertea.co/#product-classic",
         "name": "Yertea Classic Botanical Mate Tonic (12oz)",
+        "sku": "CL",
+        "gtin12": "199284512382",
+        "category": "Food, Beverages & Tobacco > Beverages > Tea & Infusions",
         "brand": { "@type": "Brand", "name": "Yertea" },
         "description": "Bold, earthy hot-brewed yerba mate steeped with pure cane sugar and honey for smooth botanical energy without synthetic additives.",
         "image": "https://yertea.co/Images/bottles.jpg",
@@ -117,7 +147,9 @@
             "price": "3.89",
             "priceCurrency": "USD",
             "url": "https://yertea.co/#flavors",
-            "availability": "https://schema.org/InStock"
+            "availability": "https://schema.org/InStock",
+            "seller": { "@id": "https://yertea.co/#organization" },
+            "hasMerchantReturnPolicy": { "@id": "https://yertea.co/#return-policy" }
           },
           {
             "@type": "Offer",
@@ -125,7 +157,9 @@
             "price": "22.50",
             "priceCurrency": "USD",
             "url": "https://yertea.co/#flavors",
-            "availability": "https://schema.org/InStock"
+            "availability": "https://schema.org/InStock",
+            "seller": { "@id": "https://yertea.co/#organization" },
+            "hasMerchantReturnPolicy": { "@id": "https://yertea.co/#return-policy" }
           }
         ]
       },
@@ -133,6 +167,9 @@
         "@type": "Product",
         "@id": "https://yertea.co/#product-lemon-honey",
         "name": "Yertea Lemon Honey Botanical Mate Tonic (12oz)",
+        "sku": "LM",
+        "gtin12": "199284673021",
+        "category": "Food, Beverages & Tobacco > Beverages > Tea & Infusions",
         "brand": { "@type": "Brand", "name": "Yertea" },
         "description": "Hot-brewed yerba mate balanced with fresh-pressed lemon juice and raw wildflower honey for crisp, clean botanical energy.",
         "image": "https://yertea.co/Images/bottles.jpg",
@@ -144,7 +181,9 @@
             "price": "3.89",
             "priceCurrency": "USD",
             "url": "https://yertea.co/#flavors",
-            "availability": "https://schema.org/InStock"
+            "availability": "https://schema.org/InStock",
+            "seller": { "@id": "https://yertea.co/#organization" },
+            "hasMerchantReturnPolicy": { "@id": "https://yertea.co/#return-policy" }
           },
           {
             "@type": "Offer",
@@ -152,7 +191,9 @@
             "price": "22.50",
             "priceCurrency": "USD",
             "url": "https://yertea.co/#flavors",
-            "availability": "https://schema.org/InStock"
+            "availability": "https://schema.org/InStock",
+            "seller": { "@id": "https://yertea.co/#organization" },
+            "hasMerchantReturnPolicy": { "@id": "https://yertea.co/#return-policy" }
           }
         ]
       },
@@ -160,6 +201,9 @@
         "@type": "Product",
         "@id": "https://yertea.co/#product-raspberry",
         "name": "Yertea Raspberry Botanical Mate Tonic (12oz)",
+        "sku": "RS",
+        "gtin12": "199284972780",
+        "category": "Food, Beverages & Tobacco > Beverages > Tea & Infusions",
         "brand": { "@type": "Brand", "name": "Yertea" },
         "description": "Tart red raspberry puree blended with hot-brewed yerba mate and pure cane sugar for smooth botanical energy.",
         "image": "https://yertea.co/Images/bottles.jpg",
@@ -171,7 +215,9 @@
             "price": "3.89",
             "priceCurrency": "USD",
             "url": "https://yertea.co/#flavors",
-            "availability": "https://schema.org/InStock"
+            "availability": "https://schema.org/InStock",
+            "seller": { "@id": "https://yertea.co/#organization" },
+            "hasMerchantReturnPolicy": { "@id": "https://yertea.co/#return-policy" }
           },
           {
             "@type": "Offer",
@@ -179,7 +225,9 @@
             "price": "22.50",
             "priceCurrency": "USD",
             "url": "https://yertea.co/#flavors",
-            "availability": "https://schema.org/InStock"
+            "availability": "https://schema.org/InStock",
+            "seller": { "@id": "https://yertea.co/#organization" },
+            "hasMerchantReturnPolicy": { "@id": "https://yertea.co/#return-policy" }
           }
         ]
       },
@@ -201,6 +249,22 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yertea is bottled in 12oz long-neck glass bottles and is available online in Single Bottles ($3.89) or Six-Packs ($22.50) across three flavors: Classic, Lemon Honey, and Raspberry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Yertea stay shelf-stable without artificial preservatives?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yertea is brewed and hot-filled in small batches at a licensed commercial kitchen in Cleveland, Ohio using process-authority-validated thermal and pH-controlled bottling protocols, then hermetically sealed in glass for 12-month ambient shelf stability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do shipping, Cleveland local pickup, and breakage protection work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At Stripe Checkout, customers can select $0 Northeast Ohio Local Pickup/Delivery or $9.95 Regional US Ground Shipping. If any glass bottle arrives broken or unsealed, email info@yertea.co within 7 days of delivery with a photo for a free replacement or full refund."
             }
           },
           {
@@ -715,6 +779,9 @@
       >
         Checkout with Stripe 🔒
       </button>
+      <p class="text-[11px] text-center text-white/60 leading-snug">
+        Encrypted by Stripe &middot; $0 CLE Pickup or $9.95 US Shipping &middot; <a href="/refund-policy.html" class="text-yertea-teal hover:underline">7-Day Breakage Guarantee</a>
+      </p>
     </div>
   </aside>
 
@@ -1021,6 +1088,15 @@
               </div>
             </div>
 
+            <div class="mb-6 p-4 rounded-xl bg-[#18272e]/70 border border-white/15 text-xs text-white/80 leading-relaxed space-y-1.5">
+              <p class="font-display font-black uppercase tracking-wider text-yertea-green">
+                Cleveland Craft &amp; Food-Safety Standards
+              </p>
+              <p>
+                Brewed and hot-filled in small batches by <strong>Natural Drink Company LLC</strong> in a licensed Cleveland, OH commercial kitchen using process-authority-validated thermal &amp; pH-controlled bottling protocols for 12-month ambient shelf stability—no synthetic preservatives required.
+              </p>
+            </div>
+
             <a href="#wholesale" class="inline-flex items-center gap-2 text-yertea-teal font-display font-bold uppercase tracking-wider text-sm hover:underline">
               Request nutritional info & wholesale spec sheet →
             </a>
@@ -1121,6 +1197,26 @@
             </summary>
             <p class="text-white/85 text-sm sm:text-base leading-relaxed mt-3 pt-3 border-t border-white/10">
               Yertea is bottled in classic 12oz long-neck glass bottles and is available online in Single Bottles ($3.89) or Six-Packs ($22.50) across three flavors: Classic, Lemon Honey, and Raspberry.
+            </p>
+          </details>
+
+          <details class="group rounded-2xl bg-[#2e4651] border border-white/15 p-6 open:border-yertea-green/60 transition">
+            <summary class="flex items-center justify-between gap-4 font-display font-black text-lg text-white cursor-pointer">
+              <span>How does Yertea stay shelf-stable without artificial preservatives?</span>
+              <span class="text-yertea-green text-xl transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <p class="text-white/85 text-sm sm:text-base leading-relaxed mt-3 pt-3 border-t border-white/10">
+              Yertea is brewed and hot-filled in small batches at a licensed commercial kitchen in Cleveland, Ohio using process-authority-validated thermal and pH-controlled bottling protocols, then hermetically sealed in 12oz glass for 12-month ambient shelf stability.
+            </p>
+          </details>
+
+          <details class="group rounded-2xl bg-[#2e4651] border border-white/15 p-6 open:border-yertea-teal/60 transition">
+            <summary class="flex items-center justify-between gap-4 font-display font-black text-lg text-white cursor-pointer">
+              <span>How do shipping, Cleveland local pickup, and breakage protection work?</span>
+              <span class="text-yertea-teal text-xl transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <p class="text-white/85 text-sm sm:text-base leading-relaxed mt-3 pt-3 border-t border-white/10">
+              At Stripe Checkout, customers can select $0 Northeast Ohio Local Pickup/Delivery or $9.95 Regional US Ground Shipping. If any glass bottle arrives broken or unsealed, email <a href="mailto:info@yertea.co" class="text-yertea-teal hover:underline">info@yertea.co</a> within 7 days of delivery with a photo for a free replacement or full refund—see our <a href="/refund-policy.html" class="text-yertea-teal hover:underline">Refund &amp; Breakage Policy</a>.
             </p>
           </details>
 
@@ -1467,7 +1563,17 @@
 
     try {
       const saved = localStorage.getItem(CART_STORAGE_KEY);
-      if (saved) cart = JSON.parse(saved);
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed)) {
+          cart = parsed
+            .filter(item => item && typeof item.id === 'string' && CATALOG[item.id])
+            .map(item => ({
+              id: item.id,
+              quantity: Math.max(1, Math.min(99, parseInt(item.quantity, 10) || 1))
+            }));
+        }
+      }
     } catch (e) {
       cart = [];
     }
@@ -1619,8 +1725,9 @@
       cart.forEach(item => {
         const prod = CATALOG[item.id];
         if (prod) {
-          totalCount += item.quantity;
-          subtotal += prod.unitPrice * item.quantity;
+          const safeQty = Math.max(1, Math.min(99, parseInt(item.quantity, 10) || 1));
+          totalCount += safeQty;
+          subtotal += prod.unitPrice * safeQty;
         }
       });
 
@@ -1650,7 +1757,8 @@
       container.innerHTML = cart.map(item => {
         const prod = CATALOG[item.id];
         if (!prod) return '';
-        const lineTotal = formatMoney(prod.unitPrice * item.quantity);
+        const safeQty = Math.max(1, Math.min(99, parseInt(item.quantity, 10) || 1));
+        const lineTotal = formatMoney(prod.unitPrice * safeQty);
 
         return `
           <div class="rounded-2xl bg-[#243942] border border-white/15 p-4 flex items-center justify-between gap-3">
@@ -1663,7 +1771,7 @@
                 <p class="text-[11px] text-white/60">${prod.subtitle} • ${formatMoney(prod.unitPrice)} ea</p>
                 <div class="flex items-center gap-2 mt-2">
                   <button type="button" onclick="updateItemQuantity('${prod.id}', -1)" aria-label="Decrease quantity" class="w-6 h-6 rounded-lg bg-white/10 hover:bg-white/20 text-white font-black text-xs flex items-center justify-center cursor-pointer">−</button>
-                  <span class="font-display font-black text-xs text-white min-w-[18px] text-center">${item.quantity}</span>
+                  <span class="font-display font-black text-xs text-white min-w-[18px] text-center">${safeQty}</span>
                   <button type="button" onclick="updateItemQuantity('${prod.id}', 1)" aria-label="Increase quantity" class="w-6 h-6 rounded-lg bg-white/10 hover:bg-white/20 text-white font-black text-xs flex items-center justify-center cursor-pointer">+</button>
                 </div>
               </div>
