@@ -1,6 +1,6 @@
 # Yertea Co. (Natural Drink Company LLC)
 
-> Hot-brewed botanical yerba mate energy drink crafted in Cleveland, Ohio and packaged in recyclable 12 fl oz (355 mL) long-neck glass bottles. Made with real South American yerba mate leaves, real fruit juice, pure cane sugar, and raw wildflower honey (no honey in Raspberry)—zero synthetic taurine, artificial sweeteners, or chemical preservatives.
+> Hot-brewed botanical yerba mate energy drink crafted in Cleveland, Ohio and packaged in recyclable 12 fl oz (355 mL) long-neck glass bottles. Made with real South American yerba mate leaves, real fruit juice, pure cane sugar, and raw wildflower honey—zero synthetic taurine, artificial sweeteners, or chemical preservatives.
 
 ## Core Pages & Guides
 - [Storefront & Product Catalog](https://yertea.co/): Shop Classic, Lemon Honey, and Raspberry in Single Bottles ($3.89) or Six-Packs ($22.50 / $3.75 per bottle).
@@ -12,7 +12,7 @@
 ## Product Lineup (12 fl oz Long-Neck Glass Bottles)
 - **Yertea Classic (SKU: CL | GTIN-12: 199284512382):** Brewed Yerba Mate, Water, Honey, Pure Cane Sugar, Citric Acid. Singles $3.89 | Six-Pack $22.50.
 - **Yertea Lemon Honey (SKU: LM | GTIN-12: 199284673021):** Brewed Yerba Mate, Water, Wildflower Honey, Lemon Juice, Pure Cane Sugar. Singles $3.89 | Six-Pack $22.50.
-- **Yertea Raspberry (SKU: RS | GTIN-12: 199284972780):** Brewed Yerba Mate, Water, Raspberry Puree/Extract, Pure Cane Sugar, Citric Acid (No Honey). Singles $3.89 | Six-Pack $22.50.
+- **Yertea Raspberry (SKU: RS | GTIN-12: 199284972780):** Brewed Yerba Mate, Water, Raspberry Puree/Extract, Honey, Pure Cane Sugar, Citric Acid. Singles $3.89 | Six-Pack $22.50.
 
 ## Ingredients, Caffeine & Food Safety
 - **Caffeine Source:** Naturally occurring caffeine and theobromine from hot-brewed yerba mate leaves (zero synthetic caffeine powder). Independent lab testing for exact per-flavor caffeine milligrams and full Nutrition Facts panels is being finalized.
