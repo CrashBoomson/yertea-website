@@ -19,4 +19,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://yertea.co/sitemap.xml
+Sitemap: https://www.yertea.co/sitemap.xml
