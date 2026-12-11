@@ -70,6 +70,28 @@ export async function onRequestPost(context) {
     params.append("shipping_address_collection[allowed_countries][0]", "US");
     params.append("allow_promotion_codes", "true");
 
+    // Capture first-touch referral / AI-search attribution in Stripe Session metadata
+    if (typeof body.referrer === "string" && body.referrer.trim()) {
+      params.append("metadata[discovery_referrer]", body.referrer.trim().slice(0, 450));
+    }
+
+    // Optional post-purchase attribution field (captures AI-influenced journeys like ChatGPT/Perplexity -> direct search)
+    params.append("custom_fields[0][key]", "how_heard");
+    params.append("custom_fields[0][type]", "dropdown");
+    params.append("custom_fields[0][optional]", "true");
+    params.append("custom_fields[0][label][type]", "custom");
+    params.append("custom_fields[0][label][custom]", "How did you first hear about Yertea?");
+    params.append("custom_fields[0][dropdown][options][0][label]", "AI Search (ChatGPT, Perplexity, Gemini)");
+    params.append("custom_fields[0][dropdown][options][0][value]", "ai_search");
+    params.append("custom_fields[0][dropdown][options][1][label]", "Google Search");
+    params.append("custom_fields[0][dropdown][options][1][value]", "google_search");
+    params.append("custom_fields[0][dropdown][options][2][label]", "Instagram / Facebook");
+    params.append("custom_fields[0][dropdown][options][2][value]", "social_media");
+    params.append("custom_fields[0][dropdown][options][3][label]", "Cleveland Farmers Market / Event");
+    params.append("custom_fields[0][dropdown][options][3][value]", "farmers_market");
+    params.append("custom_fields[0][dropdown][options][4][label]", "Friend or Local Cafe / Venue");
+    params.append("custom_fields[0][dropdown][options][4][value]", "word_of_mouth");
+
     // Prevent $0 out-of-state parcel losses: offer $0 Northeast Ohio Local Pickup + $9.95 Regional Ground Shipping
     params.append("shipping_options[0][shipping_rate_data][type]", "fixed_amount");
     params.append("shipping_options[0][shipping_rate_data][fixed_amount][amount]", "0");

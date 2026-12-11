@@ -1,23 +1,27 @@
-# Yertea Co.
+# Yertea Co. (Natural Drink Company LLC)
 
-> Hot-brewed botanical yerba mate energy tonic packaged in 12oz long-neck glass bottles. Delivers natural caffeine with real fruit juice, cane sugar, and raw wildflower honey—zero synthetic taurine, artificial sweeteners, or chemical crash.
+> Hot-brewed botanical yerba mate energy drink crafted in Cleveland, Ohio and packaged in recyclable 12 fl oz (355 mL) long-neck glass bottles. Made with real South American yerba mate leaves, real fruit juice, pure cane sugar, and raw wildflower honey (no honey in Raspberry)—zero synthetic taurine, artificial sweeteners, or chemical preservatives.
 
-## Core Product Line (12oz Long-Neck Glass Bottles)
-- [Yertea Classic Singles](https://buy.stripe.com/7sY28qclx3cDex20bb7AI03): Original hot-brewed yerba mate lightly sweetened with cane sugar and honey (natural caffeine).
-- [Yertea Classic Six-Pack](https://buy.stripe.com/6oU4gy99l14vagM5vv7AI00): Six-pack bundle of 12oz Classic bottles.
-- [Yertea Lemon Honey Singles](https://buy.stripe.com/6oU28q3P1bJ960w2jj7AI05): Hot-brewed yerba mate with fresh-pressed lemon juice and raw wildflower honey (natural caffeine).
-- [Yertea Lemon Honey Six-Pack](https://buy.stripe.com/7sY4gyadpeVl4Wse217AI01): Six-pack bundle of 12oz Lemon Honey bottles.
-- [Yertea Raspberry Singles](https://buy.stripe.com/9B65kC71d9B19cIcXX7AI04): Hot-brewed yerba mate blended with tart red raspberry puree and cane sugar (natural caffeine).
-- [Yertea Raspberry Six-Pack](https://buy.stripe.com/9B63cu1GTaF5agM4rr7AI02): Six-pack bundle of 12oz Raspberry bottles.
+## Core Pages & Guides
+- [Storefront & Product Catalog](https://yertea.co/): Shop Classic, Lemon Honey, and Raspberry in Single Bottles ($3.89) or Six-Packs ($22.50 / $3.75 per bottle).
+- [Wholesale & Venue Cooler Program](https://yertea.co/wholesale.html): $2.40/bottle ($28.80 per 12-pack case), $4.00 MSRP (40.0% retailer margin), 5-case mix-and-match MOQ (60 bottles), 12-month ambient shelf-stable, 3–5 business day regional lead time.
+- [Where to Buy Yertea](https://yertea.co/where-to-buy.html): $0 Northeast Ohio Local Pickup/Delivery in the Cleveland area, $9.95 Regional US Ground Shipping (OH, PA, MI, IN, KY, NY), and Cleveland farmers markets/pop-ups.
+- [Yerba Mate vs. Coffee & Synthetic Energy Drinks](https://yertea.co/yerba-mate-vs-coffee.html): Side-by-side ingredient comparison of natural yerba mate caffeine + theobromine vs. synthetic energy cans and iced coffee.
+- [How Hot-Fill Glass Brewing Works](https://yertea.co/hot-fill-glass-brewing.html): Process-authority-validated thermal hold (180°F–195°F), equilibrium pH under 4.20, 2-minute inversion vacuum seal, and 12-month ambient shelf stability without artificial preservatives.
 
-## Ingredients & Nutrition Highlights
-- **Caffeine Source:** naturally occurring caffeine + theobromine from hot-brewed yerba mate leaves.
-- **Clean Ingredients:** Pure yerba mate, real fruit juice, cane sugar, raw wildflower honey, and citric acid.
-- **Free From:** Zero lab-made synthetics, artificial sweeteners, or taurine.
+## Product Lineup (12 fl oz Long-Neck Glass Bottles)
+- **Yertea Classic (SKU: CL | GTIN-12: 199284512382):** Brewed Yerba Mate, Water, Honey, Pure Cane Sugar, Citric Acid. Singles $3.89 | Six-Pack $22.50.
+- **Yertea Lemon Honey (SKU: LM | GTIN-12: 199284673021):** Brewed Yerba Mate, Water, Wildflower Honey, Lemon Juice, Pure Cane Sugar. Singles $3.89 | Six-Pack $22.50.
+- **Yertea Raspberry (SKU: RS | GTIN-12: 199284972780):** Brewed Yerba Mate, Water, Raspberry Puree/Extract, Pure Cane Sugar, Citric Acid (No Honey). Singles $3.89 | Six-Pack $22.50.
 
-## Wholesale, Contact & Policies
-- **Company:** Natural Drink Company LLC (Cleveland, OH 44102)
+## Ingredients, Caffeine & Food Safety
+- **Caffeine Source:** Naturally occurring caffeine and theobromine from hot-brewed yerba mate leaves (zero synthetic caffeine powder). Independent lab testing for exact per-flavor caffeine milligrams and full Nutrition Facts panels is being finalized.
+- **Free From:** Zero synthetic taurine, zero artificial sweeteners (no sucralose or Ace-K), zero artificial dyes or chemical preservatives.
+- **Shelf Life:** 12 months ambient shelf-stable via hot-fill thermal & pH-controlled bottling in a licensed Cleveland, OH commercial kitchen.
+
+## Company, Contact & Policies
+- **Company:** Natural Drink Company LLC (dba Yertea Co.), 2071 West 101st Street, Cleveland, OH 44102
+- **Founding Team:** Jeremy Slanker, Antwone Smith, Avonte Smith
 - **Contact:** info@yertea.co
-- **Fulfillment:** Northeast Ohio local pickup, Cleveland DSD wholesale, and regional US shipping (OH, PA, MI, IN, KY, NY).
-- [Yertea Wholesale Inquiry](https://yertea.co/#wholesale): Wholesale cases, cafe/bar bottle programs, and event tasting drops for cafes, climbing gyms, gaming hubs, bars, and craft grocers.
-- [Privacy Policy](https://yertea.co/privacy.html) | [Terms of Service](https://yertea.co/terms.html) | [Refund &amp; Breakage Policy](https://yertea.co/refund-policy.html)
+- **Policies:** [Privacy Policy](https://yertea.co/privacy.html) | [Terms of Service](https://yertea.co/terms.html) | [Refund & Breakage Policy](https://yertea.co/refund-policy.html)
+- **Last Updated:** 2026-12-11
