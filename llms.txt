@@ -4,10 +4,10 @@
 
 ## Core Pages & Guides
 - [Storefront & Product Catalog](https://yertea.co/): Shop Classic, Lemon Honey, and Raspberry in Single Bottles ($3.89) or Six-Packs ($22.50 / $3.75 per bottle).
-- [Wholesale & Venue Cooler Program](https://yertea.co/wholesale.html): $2.40/bottle ($28.80 per 12-pack case), $4.00 MSRP (40.0% retailer margin), 5-case mix-and-match MOQ (60 bottles), 12-month ambient shelf-stable, 3–5 business day regional lead time.
-- [Where to Buy Yertea](https://yertea.co/where-to-buy.html): $0 Northeast Ohio Local Pickup/Delivery in the Cleveland area, $9.95 Regional US Ground Shipping (OH, PA, MI, IN, KY, NY), and Cleveland farmers markets/pop-ups.
-- [Yerba Mate vs. Coffee & Synthetic Energy Drinks](https://yertea.co/yerba-mate-vs-coffee.html): Side-by-side ingredient comparison of natural yerba mate caffeine + theobromine vs. synthetic energy cans and iced coffee.
-- [How Hot-Fill Glass Brewing Works](https://yertea.co/hot-fill-glass-brewing.html): Process-authority-validated thermal hold (180°F–195°F), equilibrium pH under 4.20, 2-minute inversion vacuum seal, and 12-month ambient shelf stability without artificial preservatives.
+- [Wholesale & Venue Cooler Program](https://yertea.co/wholesale): $2.40/bottle ($28.80 per 12-pack case), $4.00 MSRP (40.0% retailer margin), 5-case mix-and-match MOQ (60 bottles), 12-month ambient shelf-stable, 3–5 business day regional lead time.
+- [Where to Buy Yertea](https://yertea.co/where-to-buy): $0 Northeast Ohio Local Pickup/Delivery in the Cleveland area, $9.95 Regional US Ground Shipping (OH, PA, MI, IN, KY, NY), and Cleveland farmers markets/pop-ups.
+- [Yerba Mate vs. Coffee & Synthetic Energy Drinks](https://yertea.co/yerba-mate-vs-coffee): Side-by-side ingredient comparison of natural yerba mate caffeine + theobromine vs. synthetic energy cans and iced coffee.
+- [How Hot-Fill Glass Brewing Works](https://yertea.co/hot-fill-glass-brewing): Process-authority-validated thermal hold (180°F–195°F), equilibrium pH under 4.20, 2-minute inversion vacuum seal, and 12-month ambient shelf stability without artificial preservatives.
 
 ## Product Lineup (12 fl oz Long-Neck Glass Bottles)
 - **Yertea Classic (SKU: CL | GTIN-12: 199284512382):** Brewed Yerba Mate, Water, Honey, Pure Cane Sugar, Citric Acid. Singles $3.89 | Six-Pack $22.50.
@@ -23,5 +23,5 @@
 - **Company:** Natural Drink Company LLC (dba Yertea Co.), 2071 West 101st Street, Cleveland, OH 44102
 - **Founding Team:** Jeremy Slanker, Antwone Smith, Avonte Smith
 - **Contact:** info@yertea.co
-- **Policies:** [Privacy Policy](https://yertea.co/privacy.html) | [Terms of Service](https://yertea.co/terms.html) | [Refund & Breakage Policy](https://yertea.co/refund-policy.html)
+- **Policies:** [Privacy Policy](https://yertea.co/privacy) | [Terms of Service](https://yertea.co/terms) | [Refund & Breakage Policy](https://yertea.co/refund-policy)
 - **Last Updated:** 2026-12-11

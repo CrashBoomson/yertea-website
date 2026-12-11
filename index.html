@@ -36,8 +36,11 @@
   <meta name="twitter:description" content="Naturally caffeinated from hot-brewed yerba mate, real fruit juice, cane sugar, and honey. Zero synthetic taurine or chemical crash." />
   <meta name="twitter:image" content="https://yertea.co/Images/yertea-og-preview.png" />
   
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="Images/yertea-logo-main.png" />
+  <!-- Favicon & Mobile App Chrome -->
+  <meta name="theme-color" content="#2e4651" />
+  <link rel="icon" type="image/png" href="/Images/yertea-logo-main.png" />
+  <link rel="apple-touch-icon" href="/Images/yertea-logo-main.png" />
+  <link rel="manifest" href="/site.webmanifest" />
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -149,7 +152,7 @@
         "@type": "MerchantReturnPolicy",
         "@id": "https://yertea.co/#return-policy",
         "name": "Yertea Refund & Glass Breakage Policy",
-        "url": "https://yertea.co/refund-policy.html",
+        "url": "https://yertea.co/refund-policy",
         "applicableCountry": "US",
         "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
         "merchantReturnDays": 7,
@@ -315,7 +318,7 @@
             "name": "Can cafes, bars, gyms, or retailers stock Yertea wholesale?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Yertea offers wholesale 12-pack cases at $28.80 per case ($2.40 per bottle, $4.00 MSRP for a 40% retailer margin) with a 5-case mix-and-match minimum order and 3 to 5 business day regional lead time. Apply at yertea.co/wholesale.html or through the inquiry form on yertea.co."
+              "text": "Yes. Yertea offers wholesale 12-pack cases at $28.80 per case ($2.40 per bottle, $4.00 MSRP for a 40% retailer margin) with a 5-case mix-and-match minimum order and 3 to 5 business day regional lead time. Apply at yertea.co/wholesale or through the inquiry form on yertea.co."
             }
           }
         ]
@@ -529,8 +532,8 @@
           <div class="hidden lg:flex items-center justify-start gap-6 xl:gap-8 text-xs xl:text-sm font-bold uppercase tracking-wider text-white/90">
             <a href="#flavors" class="hover:text-yertea-teal transition">The Flavors</a>
             <a href="#formula" class="hover:text-yertea-green transition">The Brew</a>
-            <a href="#vibe" class="hover:text-yertea-pink transition">Why Mate?</a>
-            <a href="#wholesale" class="hover:text-yertea-teal transition">Wholesale</a>
+            <a href="/where-to-buy" class="hover:text-yertea-pink transition">Where to Buy</a>
+            <a href="/wholesale" class="hover:text-yertea-teal transition">Wholesale</a>
           </div>
           <!-- Mobile/Tablet Left Spacer -->
           <div class="lg:hidden"></div>
@@ -764,8 +767,8 @@
           </div>
           <div class="mobile-logo-gap shrink-0"></div>
           <div class="flex-1 flex items-center justify-between pl-2">
-            <a href="#vibe" class="hover:text-yertea-pink active:text-yertea-pink transition py-0.5">Why Mate?</a>
-            <a href="#wholesale" class="hover:text-yertea-teal active:text-yertea-teal transition py-0.5">Wholesale</a>
+            <a href="/where-to-buy" class="hover:text-yertea-pink active:text-yertea-pink transition py-0.5">Where to Buy</a>
+            <a href="/wholesale" class="hover:text-yertea-teal active:text-yertea-teal transition py-0.5">Wholesale</a>
           </div>
         </div>
       </div>
@@ -823,7 +826,7 @@
         Checkout with Stripe 🔒
       </button>
       <p class="text-[11px] text-center text-white/60 leading-snug">
-        Encrypted by Stripe &middot; $0 CLE Pickup or $9.95 US Shipping &middot; <a href="/refund-policy.html" class="text-yertea-teal hover:underline">7-Day Breakage Guarantee</a>
+        Encrypted by Stripe &middot; $0 CLE Pickup or $9.95 US Shipping &middot; <a href="/refund-policy" class="text-yertea-teal hover:underline">7-Day Breakage Guarantee</a>
       </p>
     </div>
   </aside>
@@ -925,10 +928,10 @@
             <strong>Yertea</strong> is a hot-brewed botanical yerba mate energy drink crafted in Cleveland, Ohio by Natural Drink Company LLC and bottled in recyclable 12 fl oz long-neck glass. Available in <strong>Classic</strong>, <strong>Lemon Honey</strong>, and <strong>Raspberry</strong>, Yertea pairs naturally occurring yerba mate caffeine and theobromine with real fruit juice, cane sugar, and honey—with zero synthetic taurine, artificial sweeteners, or chemical preservatives.
           </p>
           <div class="mt-5 pt-4 border-t border-white/10 flex flex-wrap gap-x-6 gap-y-2 text-xs font-display font-bold uppercase tracking-wider">
-            <a href="/yerba-mate-vs-coffee.html" class="text-yertea-teal hover:underline">Yerba Mate vs. Coffee &amp; Energy Drinks →</a>
-            <a href="/hot-fill-glass-brewing.html" class="text-yertea-green hover:underline">How Hot-Fill Glass Brewing Works →</a>
-            <a href="/where-to-buy.html" class="text-yertea-pink hover:underline">Where to Buy in Cleveland &amp; Regional US →</a>
-            <a href="/wholesale.html" class="text-white/90 hover:text-yertea-teal hover:underline">Wholesale Cases (40% Margin) →</a>
+            <a href="/yerba-mate-vs-coffee" class="text-yertea-teal hover:underline">Yerba Mate vs. Coffee &amp; Energy Drinks →</a>
+            <a href="/hot-fill-glass-brewing" class="text-yertea-green hover:underline">How Hot-Fill Glass Brewing Works →</a>
+            <a href="/where-to-buy" class="text-yertea-pink hover:underline">Where to Buy in Cleveland &amp; Regional US →</a>
+            <a href="/wholesale" class="text-white/90 hover:text-yertea-teal hover:underline">Wholesale Cases (40% Margin) →</a>
           </div>
         </div>
       </div>
@@ -1144,6 +1147,8 @@
               <img 
                 src="Images/bottles.jpg" 
                 alt="Three 12oz long-neck glass bottles of Yertea Lemon Honey, Classic, and Raspberry hot-brewed yerba mate tonic" 
+                width="1639"
+                height="2047"
                 loading="lazy"
                 class="w-full h-full object-cover object-center scale-[1.03] group-hover:scale-[1.07] transition-transform duration-500 ease-out mix-blend-multiply"
               />
@@ -1207,15 +1212,15 @@
                 Cleveland Craft &amp; Food-Safety Standards
               </p>
               <p>
-                Brewed and hot-filled in small batches by <strong>Natural Drink Company LLC</strong> in a licensed Cleveland, OH commercial kitchen using process-authority-validated thermal &amp; pH-controlled bottling protocols for 12-month ambient shelf stability—no synthetic preservatives required. <a href="/hot-fill-glass-brewing.html" class="text-yertea-teal hover:underline font-bold">Read how hot-fill glass brewing works →</a>
+                Brewed and hot-filled in small batches by <strong>Natural Drink Company LLC</strong> in a licensed Cleveland, OH commercial kitchen using process-authority-validated thermal &amp; pH-controlled bottling protocols for 12-month ambient shelf stability—no synthetic preservatives required. <a href="/hot-fill-glass-brewing" class="text-yertea-teal hover:underline font-bold">Read how hot-fill glass brewing works →</a>
               </p>
             </div>
 
             <div class="flex flex-wrap gap-4 text-sm font-display font-bold uppercase tracking-wider">
-              <a href="/wholesale.html" class="inline-flex items-center gap-2 text-yertea-teal hover:underline">
+              <a href="/wholesale" class="inline-flex items-center gap-2 text-yertea-teal hover:underline">
                 View wholesale specs &amp; margins →
               </a>
-              <a href="/yerba-mate-vs-coffee.html" class="inline-flex items-center gap-2 text-yertea-green hover:underline">
+              <a href="/yerba-mate-vs-coffee" class="inline-flex items-center gap-2 text-yertea-green hover:underline">
                 Compare yerba mate vs. coffee →
               </a>
             </div>
@@ -1232,7 +1237,7 @@
                 How Does Yertea Compare to Synthetic Energy Drinks and Iced Coffee?
               </h3>
             </div>
-            <a href="/yerba-mate-vs-coffee.html" class="text-xs font-display font-black uppercase tracking-wider text-yertea-teal hover:underline shrink-0">
+            <a href="/yerba-mate-vs-coffee" class="text-xs font-display font-black uppercase tracking-wider text-yertea-teal hover:underline shrink-0">
               Read Full Comparison Guide →
             </a>
           </div>
@@ -1313,7 +1318,7 @@
                 Creator &amp; Affiliate Program &middot; Local Cleveland Community
               </p>
               <p class="text-sm text-white/85 mb-4 leading-relaxed">
-                Stream, film, DJ, or create? Partner with Yertea as an affiliate creator, or see <a href="/where-to-buy.html" class="text-yertea-teal hover:underline font-bold">where to find us around Cleveland and Northeast Ohio</a>.
+                Stream, film, DJ, or create? Partner with Yertea as an affiliate creator, or see <a href="/where-to-buy" class="text-yertea-teal hover:underline font-bold">where to find us around Cleveland and Northeast Ohio</a>.
               </p>
               <a 
                 href="#wholesale" 
@@ -1376,7 +1381,7 @@
               <span class="text-yertea-teal text-xl transition-transform duration-200 group-open:rotate-45 shrink-0">+</span>
             </summary>
             <p class="text-white/85 text-sm sm:text-base leading-relaxed mt-3 pt-3 border-t border-white/10">
-              Hot-brewed yerba mate delivers naturally occurring caffeine paired with theobromine and plant polyphenols rather than lab-synthesized stimulants. Many drinkers find this botanical combination provides smoother, steadier mental focus without the harsh spike and afternoon crash common with synthetic energy drinks or heavy espresso. <a href="/yerba-mate-vs-coffee.html" class="text-yertea-teal hover:underline">See our full Yerba Mate vs. Coffee guide</a>.
+              Hot-brewed yerba mate delivers naturally occurring caffeine paired with theobromine and plant polyphenols rather than lab-synthesized stimulants. Many drinkers find this botanical combination provides smoother, steadier mental focus without the harsh spike and afternoon crash common with synthetic energy drinks or heavy espresso. <a href="/yerba-mate-vs-coffee" class="text-yertea-teal hover:underline">See our full Yerba Mate vs. Coffee guide</a>.
             </p>
           </details>
 
@@ -1406,7 +1411,7 @@
               <span class="text-yertea-green text-xl transition-transform duration-200 group-open:rotate-45 shrink-0">+</span>
             </summary>
             <p class="text-white/85 text-sm sm:text-base leading-relaxed mt-3 pt-3 border-t border-white/10">
-              Yertea is brewed and hot-filled in small batches in Cleveland, Ohio using process-authority-validated thermal hold and pH-controlled bottling protocols (equilibrium pH under 4.20), then inverted and hermetically sealed in glass for 12-month ambient shelf stability. <a href="/hot-fill-glass-brewing.html" class="text-yertea-teal hover:underline">Learn how hot-fill glass brewing works</a>.
+              Yertea is brewed and hot-filled in small batches in Cleveland, Ohio using process-authority-validated thermal hold and pH-controlled bottling protocols (equilibrium pH under 4.20), then inverted and hermetically sealed in glass for 12-month ambient shelf stability. <a href="/hot-fill-glass-brewing" class="text-yertea-teal hover:underline">Learn how hot-fill glass brewing works</a>.
             </p>
           </details>
 
@@ -1416,7 +1421,7 @@
               <span class="text-yertea-teal text-xl transition-transform duration-200 group-open:rotate-45 shrink-0">+</span>
             </summary>
             <p class="text-white/85 text-sm sm:text-base leading-relaxed mt-3 pt-3 border-t border-white/10">
-              At Stripe Checkout, customers can select $0 Northeast Ohio Local Pickup/Delivery or $9.95 Regional US Ground Shipping across OH, PA, MI, IN, KY, and NY. If any glass bottle arrives broken or unsealed, email <a href="mailto:info@yertea.co" class="text-yertea-teal hover:underline">info@yertea.co</a> within 7 days of delivery with a photo for a free replacement or full refund—see our <a href="/refund-policy.html" class="text-yertea-teal hover:underline">Refund &amp; Breakage Policy</a> and <a href="/where-to-buy.html" class="text-yertea-teal hover:underline">Where to Buy page</a>.
+              At Stripe Checkout, customers can select $0 Northeast Ohio Local Pickup/Delivery or $9.95 Regional US Ground Shipping across OH, PA, MI, IN, KY, and NY. If any glass bottle arrives broken or unsealed, email <a href="mailto:info@yertea.co" class="text-yertea-teal hover:underline">info@yertea.co</a> within 7 days of delivery with a photo for a free replacement or full refund—see our <a href="/refund-policy" class="text-yertea-teal hover:underline">Refund &amp; Breakage Policy</a> and <a href="/where-to-buy" class="text-yertea-teal hover:underline">Where to Buy page</a>.
             </p>
           </details>
 
@@ -1426,7 +1431,7 @@
               <span class="text-yertea-teal text-xl transition-transform duration-200 group-open:rotate-45 shrink-0">+</span>
             </summary>
             <p class="text-white/85 text-sm sm:text-base leading-relaxed mt-3 pt-3 border-t border-white/10">
-              Yes. Yertea offers wholesale 12-pack cases at $28.80 per case ($2.40 per bottle, $4.00 MSRP for a 40% retailer margin) with a 5-case mix-and-match minimum order and 3 to 5 business day regional lead time. View complete specs at <a href="/wholesale.html" class="text-yertea-teal hover:underline">yertea.co/wholesale.html</a> or apply through the inquiry form below.
+              Yes. Yertea offers wholesale 12-pack cases at $28.80 per case ($2.40 per bottle, $4.00 MSRP for a 40% retailer margin) with a 5-case mix-and-match minimum order and 3 to 5 business day regional lead time. View complete specs at <a href="/wholesale" class="text-yertea-teal hover:underline">yertea.co/wholesale</a> or apply through the inquiry form below.
             </p>
           </details>
         </div>
@@ -1446,7 +1451,7 @@
           How Can Venues &amp; Retailers Stock Yertea Wholesale?
         </h2>
         <p class="text-white/85 text-lg mb-10 max-w-xl mx-auto">
-          Stocking cafes, climbing gyms, gaming hubs, bars, craft grocers, and partnering with creators. <a href="/wholesale.html" class="text-yertea-teal hover:underline font-bold">View full wholesale pricing, 5-case MOQ &amp; GTIN specs →</a>
+          Stocking cafes, climbing gyms, gaming hubs, bars, craft grocers, and partnering with creators. <a href="/wholesale" class="text-yertea-teal hover:underline font-bold">View full wholesale pricing, 5-case MOQ &amp; GTIN specs →</a>
         </p>
 
         <!-- Active Web3Forms Inquiry Form with In-Page AJAX Confirmation -->
@@ -1651,7 +1656,7 @@
               class="mt-0.5 accent-yertea-teal shrink-0"
             />
             <span>
-              I agree to receive recurring automated promotional and local market/batch drop text messages from <strong>Natural Drink Company LLC (Yertea Co.)</strong> at the mobile number provided. Consent is not a condition of purchase. Message frequency varies. Msg &amp; data rates may apply. Reply <strong>STOP</strong> to cancel, <strong>HELP</strong> for help. View our <a href="/privacy.html" class="text-yertea-teal hover:underline">Privacy Policy</a> and <a href="/terms.html" class="text-yertea-teal hover:underline">Terms of Service</a>.
+              I agree to receive recurring automated promotional and local market/batch drop text messages from <strong>Natural Drink Company LLC (Yertea Co.)</strong> at the mobile number provided. Consent is not a condition of purchase. Message frequency varies. Msg &amp; data rates may apply. Reply <strong>STOP</strong> to cancel, <strong>HELP</strong> for help. View our <a href="/privacy" class="text-yertea-teal hover:underline">Privacy Policy</a> and <a href="/terms" class="text-yertea-teal hover:underline">Terms of Service</a>.
             </span>
           </label>
           <div class="text-center pt-1">
@@ -1690,15 +1695,15 @@
       <!-- Navigation, Guides & Policy Links -->
       <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2.5 text-white/80">
         <a href="#flavors" class="hover:text-yertea-green transition">Shop</a>
-        <a href="/wholesale.html" class="hover:text-yertea-green transition">Wholesale</a>
-        <a href="/where-to-buy.html" class="hover:text-yertea-teal transition">Where to Buy</a>
-        <a href="/yerba-mate-vs-coffee.html" class="hover:text-yertea-pink transition">Mate vs. Coffee</a>
-        <a href="/hot-fill-glass-brewing.html" class="hover:text-yertea-teal transition">Glass Brewing</a>
+        <a href="/wholesale" class="hover:text-yertea-green transition">Wholesale</a>
+        <a href="/where-to-buy" class="hover:text-yertea-teal transition">Where to Buy</a>
+        <a href="/yerba-mate-vs-coffee" class="hover:text-yertea-pink transition">Mate vs. Coffee</a>
+        <a href="/hot-fill-glass-brewing" class="hover:text-yertea-teal transition">Glass Brewing</a>
         <a href="#faq" class="hover:text-yertea-teal transition">FAQ</a>
         <span class="text-white/25 hidden sm:inline">|</span>
-        <a href="/privacy.html" class="hover:text-yertea-teal transition">Privacy</a>
-        <a href="/terms.html" class="hover:text-yertea-teal transition">Terms</a>
-        <a href="/refund-policy.html" class="hover:text-yertea-teal transition">Refunds</a>
+        <a href="/privacy" class="hover:text-yertea-teal transition">Privacy</a>
+        <a href="/terms" class="hover:text-yertea-teal transition">Terms</a>
+        <a href="/refund-policy" class="hover:text-yertea-teal transition">Refunds</a>
       </div>
 
       <!-- Find Us On Social Section -->

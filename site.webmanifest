@@ -1,0 +1,16 @@
+{
+  "name": "Yertea Co. — Botanical Yerba Mate Energy",
+  "short_name": "Yertea",
+  "description": "Hot-brewed botanical yerba mate energy in 12oz glass bottles, crafted in Cleveland, Ohio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#233640",
+  "theme_color": "#2e4651",
+  "icons": [
+    {
+      "src": "/Images/yertea-logo-main.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
