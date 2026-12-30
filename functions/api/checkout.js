@@ -64,7 +64,7 @@ export async function onRequestPost(context) {
     // Encode line_items into Stripe's form-urlencoded format
     const params = new URLSearchParams();
     params.append("mode", "payment");
-    params.append("success_url", `${origin}/?checkout=success`);
+    params.append("success_url", `${origin}/?checkout=success&session_id={CHECKOUT_SESSION_ID}`);
     params.append("cancel_url", `${origin}/?checkout=canceled#flavors`);
     params.append("billing_address_collection", "auto");
     params.append("shipping_address_collection[allowed_countries][0]", "US");

@@ -2098,18 +2098,30 @@
           throw new Error(data.error || `Checkout error (HTTP ${response.status}).`);
         }
 
-        const cartTotal = cart.reduce((sum, item) => {
+        const gaItems = cart.map(item => {
           const prod = CATALOG[item.id];
-          return sum + (prod ? prod.unitPrice * item.quantity : 0);
-        }, 0);
+          const safeQty = Math.max(1, Math.min(99, parseInt(item.quantity, 10) || 1));
+          return {
+            item_id: item.id,
+            item_name: prod ? prod.name : item.id,
+            price: prod ? prod.unitPrice : 0,
+            quantity: safeQty
+          };
+        });
+        const cartTotal = Number(gaItems.reduce((sum, item) => sum + item.price * item.quantity, 0).toFixed(2));
+        try {
+          sessionStorage.setItem('yertea_pending_checkout_v1', JSON.stringify({
+            value: cartTotal,
+            items: gaItems,
+            timestamp: Date.now()
+          }));
+        } catch (e) {}
         if (typeof window.gtag === 'function') {
           gtag('event', 'begin_checkout', {
             currency: 'USD',
-            value: Number(cartTotal.toFixed(2)),
-            items: cart.map(item => {
-              const prod = CATALOG[item.id];
-              return { item_id: item.id, item_name: prod ? prod.name : item.id, price: prod ? prod.unitPrice : 0, quantity: item.quantity };
-            })
+            value: cartTotal,
+            items: gaItems,
+            transport_type: 'beacon'
           });
         }
 
@@ -2133,14 +2145,72 @@
       const text = document.getElementById('status-banner-text');
 
       if (status === 'success') {
+        const sessionId = (params.get('session_id') || '').trim();
+        let purchaseItems = [];
+        let purchaseValue = 0;
+
+        try {
+          const pendingRaw = sessionStorage.getItem('yertea_pending_checkout_v1');
+          sessionStorage.removeItem('yertea_pending_checkout_v1');
+          if (pendingRaw) {
+            const pending = JSON.parse(pendingRaw);
+            if (Array.isArray(pending.items) && pending.items.length > 0) {
+              purchaseItems = pending.items;
+              purchaseValue = Number(pending.value) || 0;
+            }
+          }
+        } catch (e) {}
+
+        if (purchaseItems.length === 0 && cart.length > 0) {
+          purchaseItems = cart.map(item => {
+            const prod = CATALOG[item.id];
+            const safeQty = Math.max(1, Math.min(99, parseInt(item.quantity, 10) || 1));
+            return {
+              item_id: item.id,
+              item_name: prod ? prod.name : item.id,
+              price: prod ? prod.unitPrice : 0,
+              quantity: safeQty
+            };
+          });
+          purchaseValue = Number(purchaseItems.reduce((sum, item) => sum + item.price * item.quantity, 0).toFixed(2));
+        }
+
+        const transactionId = sessionId || `yertea_${Date.now()}`;
+        let alreadyTracked = false;
+        if (sessionId) {
+          try {
+            const trackedRaw = localStorage.getItem('yertea_tracked_txns_v1');
+            const tracked = trackedRaw ? JSON.parse(trackedRaw) : [];
+            if (Array.isArray(tracked) && tracked.includes(sessionId)) {
+              alreadyTracked = true;
+            } else {
+              const updated = Array.isArray(tracked) ? tracked.slice(-19) : [];
+              updated.push(sessionId);
+              localStorage.setItem('yertea_tracked_txns_v1', JSON.stringify(updated));
+            }
+          } catch (e) {}
+        }
+
         cart = [];
         saveCart();
         renderCart();
         banner.classList.remove('hidden');
-        if (typeof window.gtag === 'function') {
-          gtag('event', 'checkout_completed');
+
+        if (!alreadyTracked && typeof window.gtag === 'function') {
+          gtag('event', 'purchase', {
+            transaction_id: transactionId,
+            currency: 'USD',
+            value: purchaseValue,
+            items: purchaseItems
+          });
+          gtag('event', 'checkout_completed', {
+            transaction_id: transactionId,
+            currency: 'USD',
+            value: purchaseValue
+          });
         }
       } else if (status === 'canceled') {
+        try { sessionStorage.removeItem('yertea_pending_checkout_v1'); } catch (e) {}
         banner.classList.remove('hidden', 'border-yertea-green');
         banner.classList.add('border-yertea-pink');
         icon.textContent = '🧊';
